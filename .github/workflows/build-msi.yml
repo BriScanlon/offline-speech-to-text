@@ -76,3 +76,4 @@ jobs:
           name: msi
           path: dist/*.msi
           if-no-files-found: error
+          retention-days: 7
